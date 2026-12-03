@@ -3,7 +3,7 @@
   "private": true,
   "packageManager": "pnpm@10.33.4",
   "engines": {
-    "node": "24.x"
+    "node": ">=24"
   },
   "scripts": {
     "lint": "eslint . --cache --concurrency auto",
@@ -12,7 +12,7 @@
     "check": "pnpm lint && pnpm typecheck && pnpm test --run"
   },
   "devDependencies": {
-    "@types/node": "^24.12.2",
+    "@types/node": "^26.0.0",
     "@ycs77/eslint-config": "^8.0.0",
     "eslint": "^10.2.1",
     "typescript": "~6.0.3",
